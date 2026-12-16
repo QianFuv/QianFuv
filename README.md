@@ -9,10 +9,10 @@
 
 <!-- PROJECTS:START -->
 <p align="center">
-<a href="https://github.com/QianFuv/Yousage"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-Yousage-dark.svg"><img alt="Yousage" src="assets/repo-Yousage-light.svg" width="49%"></picture></a>
 <a href="https://github.com/QianFuv/LitRadar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-LitRadar-dark.svg"><img alt="LitRadar" src="assets/repo-LitRadar-light.svg" width="49%"></picture></a>
-<a href="https://github.com/QianFuv/QianFuv.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-QianFuv.github.io-dark.svg"><img alt="QianFuv.github.io" src="assets/repo-QianFuv.github.io-light.svg" width="49%"></picture></a>
 <a href="https://github.com/QianFuv/Roomark"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-Roomark-dark.svg"><img alt="Roomark" src="assets/repo-Roomark-light.svg" width="49%"></picture></a>
+<a href="https://github.com/QianFuv/Exta"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-Exta-dark.svg"><img alt="Exta" src="assets/repo-Exta-light.svg" width="49%"></picture></a>
+<a href="https://github.com/QianFuv/Yousage"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-Yousage-dark.svg"><img alt="Yousage" src="assets/repo-Yousage-light.svg" width="49%"></picture></a>
 </p>
 <!-- PROJECTS:END -->
 
@@ -28,5 +28,5 @@
 </picture>
 
 <!-- UPDATED:START -->
-<p align="right"><sub>auto-updated 2026-12-15 12:19 UTC</sub></p>
+<p align="right"><sub>auto-updated 2026-12-16 07:34 UTC</sub></p>
 <!-- UPDATED:END -->
